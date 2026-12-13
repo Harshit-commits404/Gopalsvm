@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  /* Hindutva / Vidya Bharati Cultural Architecture — Bhagwa, Kumkum & Chandan */
+  --color-chandan-canvas: #f6ece0;
+  --color-kesari-mist: #faf2e8;
+  --color-kusum-panel: #eedcc6;
+  --color-chandan-card: #fdf8f1;
+  --color-brass-border: #d8c0a2;
+
+  --color-kumkum-dark: #3e140e;
+  --color-sindoor: #7c2d12;
+  --color-sindoor-soft: #eedcc6;
+
+  --color-bhagwa: #d9530f;
+  --color-bhagwa-dark: #b43f09;
+  --color-bhagwa-soft: #fae8dc;
+
+  --color-gold: #fbbf24;
+  --color-burgundy: #682d36;
+
+  --color-ink: #231610;
+  --color-muted: #5c4638;
+}
+
+@layer base {
+  html {
+    font-family: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+    color: var(--color-ink);
+    background-color: var(--color-chandan-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading,
+  .font-display {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-editorial {
+    font-family: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+  }
+
+  .font-devanagari {
+    font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+  }
+
+  .font-mono-tech {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-chandan-canvas);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-bhagwa);
+    outline-offset: 2px;
+  }
+}
